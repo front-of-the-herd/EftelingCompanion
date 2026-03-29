@@ -104,6 +104,43 @@ body {
 }
 
 /* ─── Live Badge ────────────────────────────────────────────────────────────── */
+/* ─── Header controls row (live badge + lang toggle) ────────────────────────── */
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* ─── Language Toggle ───────────────────────────────────────────────────────── */
+.lang-toggle {
+  display: flex;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(200, 169, 81, 0.4);
+}
+
+.lang-btn {
+  padding: 0.3rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  background: transparent;
+  color: var(--color-cream-dark);
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.lang-btn:hover {
+  background: rgba(200, 169, 81, 0.15);
+  color: var(--color-cream);
+}
+.lang-btn--active {
+  background: var(--color-gold);
+  color: var(--color-forest-deep);
+}
+
 .live-badge {
   display: inline-flex;
   align-items: center;
@@ -210,6 +247,13 @@ body {
   gap: 0.75rem 1.5rem;
   margin-top: 0.5rem;
   padding: 0 0.25rem;
+}
+
+.date-legend__label {
+  font-size: 0.72rem;
+  color: var(--color-cream-dark);
+  opacity: 0.6;
+  font-weight: 500;
 }
 
 .date-legend__item {

@@ -1,15 +1,18 @@
 import type { MagicalTip } from '../types/index.ts'
+import { useLang } from '../i18n/LanguageContext.tsx'
 
 interface MagicalTipsProps {
   tips: MagicalTip[]
 }
 
 export function MagicalTips({ tips }: MagicalTipsProps) {
+  const { t } = useLang()
+
   return (
     <div className="card tips-card">
       <div className="card-header">
         <span className="card-icon">🪄</span>
-        <h2 className="card-title">Magische Tips voor Deze Dag</h2>
+        <h2 className="card-title">{t.tipsCardTitle}</h2>
       </div>
 
       <ol className="tips-list">
